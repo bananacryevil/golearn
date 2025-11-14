@@ -1,0 +1,107 @@
+{
+  "program": {
+    "title": "52-Week Golang Backend Developer Program",
+    "duration": "52 weeks (4 quarters × 13 weeks)",
+    "description": "A comprehensive backend engineering curriculum designed to transform beginners into production-ready Go backend developers"
+  },
+  "quarter": "Q2",
+  "weeks": "14-26",
+  "theme": "Web Services and API Development",
+  "description": "Build production-grade RESTful APIs, learn HTTP fundamentals, and master database integration with Go",
+  "learning_objectives": [
+    "Design and implement RESTful APIs following industry best practices and HTTP specifications",
+    "Integrate SQL and NoSQL databases with proper connection pooling and transaction management",
+    "Implement authentication and authorization using JWT, OAuth2, and session management",
+    "Apply middleware patterns for logging, authentication, CORS, and rate limiting",
+    "Understand API versioning, documentation (OpenAPI/Swagger), and testing strategies for web services"
+  ],
+  "key_topics": [
+    "HTTP fundamentals and REST principles",
+    "Web frameworks (net/http, gorilla/mux, chi, or gin)",
+    "Database integration (PostgreSQL, MySQL)",
+    "SQL and database design",
+    "ORM patterns (GORM) vs raw SQL",
+    "Authentication and authorization (JWT, OAuth2)",
+    "Middleware and request handling",
+    "API documentation with Swagger/OpenAPI",
+    "Input validation and sanitization",
+    "Integration testing for APIs"
+  ],
+  "capstone_project": {
+    "title": "Task Management API with Multi-tenancy",
+    "description": "Develop a complete RESTful API for a task management system with user authentication, role-based access control, and PostgreSQL backend",
+    "requirements": [
+      "User registration, login, and JWT-based authentication",
+      "CRUD operations for tasks, projects, and teams",
+      "Role-based access control (admin, manager, member)",
+      "Multi-tenant data isolation by organization",
+      "Pagination, filtering, and sorting for list endpoints",
+      "Database migrations and seed data",
+      "Comprehensive API documentation with Swagger",
+      "Unit and integration tests for all endpoints",
+      "Request validation and structured error responses",
+      "Docker Compose setup for local development"
+    ],
+    "skills_demonstrated": [
+      "RESTful API design and implementation",
+      "Database modeling and SQL proficiency",
+      "Authentication and authorization patterns",
+      "Middleware architecture",
+      "API testing and documentation",
+      "Container orchestration basics"
+    ]
+  },
+  "recommended_weekly_structure": {
+    "weeks_1_12": {
+      "learning": "20-25 hours/week of structured learning and practice",
+      "projects": "5-10 hours/week on weekly mini-projects",
+      "breakdown": [
+        "Video lectures and reading: 8-10 hours",
+        "Coding exercises and labs: 10-12 hours",
+        "Weekly mini-project: 5-8 hours",
+        "Review and practice: 2-3 hours"
+      ]
+    },
+    "week_13": {
+      "capstone_project": "30-35 hours dedicated to capstone project completion",
+      "activities": [
+        "Project implementation",
+        "Testing and debugging",
+        "Documentation and presentation preparation",
+        "Code review and refinement"
+      ]
+    }
+  },
+  "assessment_strategy": {
+    "continuous_assessment": [
+      "Weekly coding challenges and mini-projects",
+      "Peer code reviews",
+      "Quiz assessments on theoretical concepts"
+    ],
+    "capstone_evaluation": [
+      "Evaluated on functionality, code quality, and best practices",
+      "Presentation and documentation review",
+      "Technical interview-style Q&A about implementation decisions"
+    ]
+  },
+  "context": {
+    "previous_quarter": "Q1: Go Foundations and Programming Fundamentals",
+    "builds_on": [
+      "Go syntax and idiomatic code from Q1 is used throughout API development",
+      "Error handling patterns from Q1 are critical for HTTP error responses",
+      "Struct and interface knowledge enables clean API architecture",
+      "Testing fundamentals from Q1 extend to API integration testing",
+      "JSON handling from Q1 is essential for request/response processing"
+    ],
+    "prepares_for": {
+      "next_quarter": "Q3: Distributed Systems and Microservices Architecture",
+      "key_connections": [
+        "Single API patterns learned here scale to microservices architecture",
+        "Database integration techniques apply to service-specific databases",
+        "Authentication patterns extend to service-to-service authentication",
+        "RESTful principles inform inter-service communication design",
+        "Docker knowledge enables containerized microservices deployment"
+      ]
+    }
+  }
+}

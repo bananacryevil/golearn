@@ -1,0 +1,85 @@
+{
+  "objective": "Master Go language fundamentals and core concurrent programming model",
+  "weeks": [
+    {
+      "week_number": 1,
+      "primary_topic": "Go Language Fundamentals",
+      "key_concepts": [
+        "go modules and go.mod",
+        "basic syntax and types",
+        "control flow structures",
+        "file I/O operations"
+      ],
+      "capstone": {
+        "title": "CLI Tool",
+        "description": "Build a simple command-line tool such as a Todo manager or word counter that reads and writes to files.",
+        "requirements": [
+          "Parse command line arguments using flags package",
+          "Implement basic CRUD operations for data",
+          "Handle file I/O errors with proper error messages",
+          "Use appropriate primitive data structures"
+        ]
+      }
+    },
+    {
+      "week_number": 2,
+      "primary_topic": "Composite Types & Functions",
+      "key_concepts": [
+        "slices and maps usage",
+        "struct definitions",
+        "functions and error handling",
+        "code refactoring"
+      ],
+      "capstone": {
+        "title": "Refactor Week 1 Tool",
+        "description": "Refactor your previous CLI tool to use structs and separate functions for better organization.",
+        "requirements": [
+          "Define struct type to represent your data model",
+          "Extract logic into small, focused functions",
+          "Return errors from functions instead of panicking",
+          "Improve overall code organization and readability"
+        ]
+      }
+    },
+    {
+      "week_number": 3,
+      "primary_topic": "Methods & Interfaces",
+      "key_concepts": [
+        "methods with value/pointer receivers",
+        "interface definitions",
+        "io package patterns",
+        "decoupling through interfaces"
+      ],
+      "capstone": {
+        "title": "Add Interface Abstraction",
+        "description": "Refactor your tool to use interfaces for storage, decoupling business logic from file system.",
+        "requirements": [
+          "Define Storage interface with Save and Load methods",
+          "Implement FileStorage struct satisfying interface",
+          "Use interface types in function signatures",
+          "Demonstrate how interface enables testing/swapping implementations"
+        ]
+      }
+    },
+    {
+      "week_number": 4,
+      "primary_topic": "Concurrency",
+      "key_concepts": [
+        "goroutines",
+        "channels for communication",
+        "sync.WaitGroup",
+        "worker pool pattern"
+      ],
+      "capstone": {
+        "title": "Make Tool Concurrent",
+        "description": "Add concurrency to your tool using goroutines and channels to process multiple items in parallel.",
+        "requirements": [
+          "Launch goroutines to process items concurrently",
+          "Use channels to coordinate between goroutines",
+          "Implement worker pool pattern for controlled concurrency",
+          "Add WaitGroup or context for proper synchronization"
+        ]
+      }
+    }
+  ]
+}

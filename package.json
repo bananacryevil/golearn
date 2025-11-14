@@ -1,0 +1,25 @@
+{
+  "name": "golearn-adaptive-curriculum",
+  "version": "1.0.0",
+  "description": "AI-powered adaptive Go learning curriculum system",
+  "scripts": {
+    "init-db": "node scripts/init-database.js",
+    "start-n8n": "n8n start",
+    "start-frontend": "cd frontend && npm run dev",
+    "install-all": "npm install && cd frontend && npm install"
+  },
+  "dependencies": {
+    "better-sqlite3": "^9.2.2"
+  },
+  "devDependencies": {},
+  "keywords": [
+    "learning",
+    "curriculum",
+    "adaptive",
+    "ai",
+    "golang",
+    "n8n"
+  ],
+  "author": "",
+  "license": "MIT"
+}

@@ -1,0 +1,85 @@
+{
+  "quarter": "Q1",
+  "title": "Go Foundations and Programming Fundamentals",
+  "weeks": "1-13",
+  "weekly_topics": [
+    {
+      "week": 1,
+      "primary_topic": "Setup, Syntax, Variables, and Basic Types",
+      "secondary_topic": "Intro to Go Modules and go.mod",
+      "objective": "Set up a Go development environment, understand basic syntax, work with variables and primitive types, and create your first Go module."
+    },
+    {
+      "week": 2,
+      "primary_topic": "Control Structures and Operators",
+      "secondary_topic": "Conditional Logic and Loops in Go",
+      "objective": "Master if/else statements, switch cases, for loops, and operators to control program flow and implement basic algorithms."
+    },
+    {
+      "week": 3,
+      "primary_topic": "Functions and Scope",
+      "secondary_topic": "Multiple Return Values and Named Returns",
+      "objective": "Write functions with various signatures, understand parameter passing, return multiple values, and grasp variable scope and closure concepts."
+    },
+    {
+      "week": 4,
+      "primary_topic": "Arrays, Slices, and Maps",
+      "secondary_topic": "Collection Operations and Iteration Patterns",
+      "objective": "Work effectively with Go's collection types, perform common operations like append/delete, and understand the differences between arrays and slices."
+    },
+    {
+      "week": 5,
+      "primary_topic": "Structs and Methods",
+      "secondary_topic": "Composition and Embedding",
+      "objective": "Define custom types using structs, attach methods to types, and apply composition patterns to build complex data structures."
+    },
+    {
+      "week": 6,
+      "primary_topic": "Interfaces and Polymorphism",
+      "secondary_topic": "Implicit Interface Implementation and Type Assertions",
+      "objective": "Understand Go's interface system, implement implicit interfaces, use type assertions and type switches, and leverage polymorphism in design."
+    },
+    {
+      "week": 7,
+      "primary_topic": "Error Handling Patterns",
+      "secondary_topic": "Custom Errors and Panic/Recover Mechanisms",
+      "objective": "Master idiomatic error handling, create custom error types, understand when to use panic/recover, and implement robust error propagation."
+    },
+    {
+      "week": 8,
+      "primary_topic": "Pointers and Memory Management",
+      "secondary_topic": "Value vs Reference Semantics and Garbage Collection",
+      "objective": "Understand pointer mechanics, choose between value and pointer receivers, grasp memory allocation patterns, and learn about Go's garbage collector."
+    },
+    {
+      "week": 9,
+      "primary_topic": "Goroutines and Concurrency Basics",
+      "secondary_topic": "WaitGroups and Basic Synchronization",
+      "objective": "Launch goroutines for concurrent execution, synchronize goroutines using WaitGroups, and understand Go's concurrency model and scheduler."
+    },
+    {
+      "week": 10,
+      "primary_topic": "Channels and Communication",
+      "secondary_topic": "Buffered vs Unbuffered Channels and Select Statement",
+      "objective": "Use channels for goroutine communication, understand channel semantics, implement the select statement for multiplexing, and apply channel patterns."
+    },
+    {
+      "week": 11,
+      "primary_topic": "Advanced Concurrency Patterns",
+      "secondary_topic": "Worker Pools, Context, and Cancellation",
+      "objective": "Build worker pool patterns, use context for cancellation and timeouts, implement pipeline patterns, and handle graceful shutdown scenarios."
+    },
+    {
+      "week": 12,
+      "primary_topic": "Testing and Benchmarking",
+      "secondary_topic": "Table-Driven Tests and Test Coverage",
+      "objective": "Write comprehensive unit tests using the testing package, implement table-driven tests, measure test coverage, and create benchmarks for performance analysis."
+    },
+    {
+      "week": 13,
+      "primary_topic": "Capstone Project: Concurrent File Processing System",
+      "secondary_topic": "Integration and Best Practices",
+      "objective": "Build a complete CLI application that demonstrates mastery of all Q1 concepts including concurrency, error handling, testing, and idiomatic Go code."
+    }
+  ]
+}

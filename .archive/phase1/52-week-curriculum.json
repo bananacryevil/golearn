@@ -1,0 +1,275 @@
+{
+  "program": {
+    "title": "52-Week Golang Backend Developer Program",
+    "duration": "52 weeks (4 quarters × 13 weeks)",
+    "description": "A comprehensive backend engineering curriculum designed to transform beginners into production-ready Go backend developers"
+  },
+  "quarters": [
+    {
+      "quarter": "Q1",
+      "weeks": "1-13",
+      "theme": "Go Foundations and Programming Fundamentals",
+      "description": "Master Go syntax, core programming concepts, and build a strong foundation in software engineering principles",
+      "learning_objectives": [
+        "Write idiomatic Go code using variables, control structures, functions, and error handling patterns",
+        "Understand Go's type system, including structs, interfaces, and composition over inheritance",
+        "Master Go's concurrency primitives (goroutines, channels, select) and concurrent programming patterns",
+        "Apply testing methodologies using Go's built-in testing framework and table-driven tests",
+        "Understand memory management, pointers, and Go's garbage collection behavior"
+      ],
+      "key_topics": [
+        "Go syntax and basic constructs",
+        "Functions, methods, and interfaces",
+        "Error handling and panic/recover",
+        "Goroutines and channels",
+        "Packages and modules",
+        "Testing and benchmarking",
+        "Working with JSON and file I/O",
+        "Standard library exploration"
+      ],
+      "capstone_project": {
+        "title": "Concurrent File Processing System",
+        "description": "Build a CLI application that processes large datasets concurrently, demonstrating mastery of goroutines, channels, and error handling",
+        "requirements": [
+          "Parse and validate command-line arguments",
+          "Read multiple large files concurrently using worker pools",
+          "Process data (e.g., log analysis, CSV transformation, or text statistics)",
+          "Aggregate results using channels and synchronization primitives",
+          "Generate formatted reports with comprehensive error handling",
+          "Include unit tests with >80% code coverage",
+          "Implement graceful shutdown and context cancellation"
+        ],
+        "skills_demonstrated": [
+          "Concurrent programming patterns",
+          "Error handling and validation",
+          "File I/O and data processing",
+          "Testing and documentation",
+          "CLI design and user experience"
+        ]
+      }
+    },
+    {
+      "quarter": "Q2",
+      "weeks": "14-26",
+      "theme": "Web Services and API Development",
+      "description": "Build production-grade RESTful APIs, learn HTTP fundamentals, and master database integration with Go",
+      "learning_objectives": [
+        "Design and implement RESTful APIs following industry best practices and HTTP specifications",
+        "Integrate SQL and NoSQL databases with proper connection pooling and transaction management",
+        "Implement authentication and authorization using JWT, OAuth2, and session management",
+        "Apply middleware patterns for logging, authentication, CORS, and rate limiting",
+        "Understand API versioning, documentation (OpenAPI/Swagger), and testing strategies for web services"
+      ],
+      "key_topics": [
+        "HTTP fundamentals and REST principles",
+        "Web frameworks (net/http, gorilla/mux, chi, or gin)",
+        "Database integration (PostgreSQL, MySQL)",
+        "SQL and database design",
+        "ORM patterns (GORM) vs raw SQL",
+        "Authentication and authorization (JWT, OAuth2)",
+        "Middleware and request handling",
+        "API documentation with Swagger/OpenAPI",
+        "Input validation and sanitization",
+        "Integration testing for APIs"
+      ],
+      "capstone_project": {
+        "title": "Task Management API with Multi-tenancy",
+        "description": "Develop a complete RESTful API for a task management system with user authentication, role-based access control, and PostgreSQL backend",
+        "requirements": [
+          "User registration, login, and JWT-based authentication",
+          "CRUD operations for tasks, projects, and teams",
+          "Role-based access control (admin, manager, member)",
+          "Multi-tenant data isolation by organization",
+          "Pagination, filtering, and sorting for list endpoints",
+          "Database migrations and seed data",
+          "Comprehensive API documentation with Swagger",
+          "Unit and integration tests for all endpoints",
+          "Request validation and structured error responses",
+          "Docker Compose setup for local development"
+        ],
+        "skills_demonstrated": [
+          "RESTful API design and implementation",
+          "Database modeling and SQL proficiency",
+          "Authentication and authorization patterns",
+          "Middleware architecture",
+          "API testing and documentation",
+          "Container orchestration basics"
+        ]
+      }
+    },
+    {
+      "quarter": "Q3",
+      "weeks": "27-39",
+      "theme": "Distributed Systems and Microservices Architecture",
+      "description": "Architect and build scalable microservices, implement message queues, caching strategies, and service communication patterns",
+      "learning_objectives": [
+        "Design and implement microservices architecture with proper service boundaries and communication patterns",
+        "Integrate message queues (RabbitMQ, Kafka) for asynchronous processing and event-driven architectures",
+        "Implement caching strategies using Redis for performance optimization and session management",
+        "Build and consume gRPC services with protocol buffers for efficient inter-service communication",
+        "Apply distributed system patterns including circuit breakers, service discovery, and distributed tracing"
+      ],
+      "key_topics": [
+        "Microservices architecture principles",
+        "Service-to-service communication (REST, gRPC)",
+        "Message queues (RabbitMQ, Kafka)",
+        "Event-driven architecture patterns",
+        "Caching strategies with Redis",
+        "API gateways and service mesh concepts",
+        "Protocol Buffers and gRPC",
+        "Circuit breakers and resilience patterns",
+        "Service discovery and load balancing",
+        "Distributed tracing (OpenTelemetry, Jaeger)",
+        "Observability and monitoring (Prometheus, Grafana)"
+      ],
+      "capstone_project": {
+        "title": "E-Commerce Microservices Platform",
+        "description": "Build a distributed e-commerce system with multiple microservices handling products, orders, inventory, payments, and notifications",
+        "requirements": [
+          "5+ microservices: API Gateway, User Service, Product Service, Order Service, Payment Service, Notification Service",
+          "gRPC for inter-service communication with protocol buffers",
+          "Event-driven architecture using RabbitMQ or Kafka for order processing",
+          "Redis caching for product catalog and session management",
+          "Saga pattern for distributed transactions (order → payment → inventory)",
+          "Circuit breaker implementation for external service calls",
+          "Centralized logging and distributed tracing with Jaeger",
+          "Docker Compose and Kubernetes manifests for deployment",
+          "Health checks and graceful shutdown for all services",
+          "Comprehensive monitoring with Prometheus and Grafana dashboards"
+        ],
+        "skills_demonstrated": [
+          "Microservices architecture and design",
+          "Event-driven patterns and message queues",
+          "gRPC and protocol buffers",
+          "Distributed system resilience patterns",
+          "Observability and monitoring",
+          "Container orchestration with Kubernetes"
+        ]
+      }
+    },
+    {
+      "quarter": "Q4",
+      "weeks": "40-52",
+      "theme": "Production Engineering and Advanced Backend Systems",
+      "description": "Master production deployment, DevOps practices, performance optimization, security hardening, and real-world engineering workflows",
+      "learning_objectives": [
+        "Deploy and manage Go applications on cloud platforms (AWS/GCP/Azure) with CI/CD pipelines",
+        "Implement comprehensive security practices including encryption, secrets management, and vulnerability scanning",
+        "Optimize application performance through profiling, benchmarking, and identifying bottlenecks",
+        "Design and implement scalable systems with advanced patterns like CQRS, event sourcing, and real-time features",
+        "Apply production engineering practices including monitoring, incident response, and site reliability engineering principles"
+      ],
+      "key_topics": [
+        "Cloud deployment (AWS, GCP, Azure)",
+        "CI/CD pipelines (GitHub Actions, GitLab CI, Jenkins)",
+        "Kubernetes advanced patterns and Helm charts",
+        "Security best practices and OWASP guidelines",
+        "Secrets management (Vault, AWS Secrets Manager)",
+        "Performance profiling and optimization",
+        "Database optimization and query tuning",
+        "WebSockets and Server-Sent Events",
+        "GraphQL API development",
+        "CQRS and Event Sourcing patterns",
+        "Blue-green deployments and canary releases",
+        "Logging, metrics, and alerting strategies",
+        "SLIs, SLOs, and SLA management",
+        "Disaster recovery and backup strategies"
+      ],
+      "capstone_project": {
+        "title": "Real-Time Collaborative Platform (Production-Ready)",
+        "description": "Build and deploy a production-ready real-time collaborative platform (e.g., project management, document collaboration, or chat system) with full DevOps pipeline",
+        "requirements": [
+          "Real-time features using WebSockets or Server-Sent Events",
+          "GraphQL API alongside REST endpoints",
+          "CQRS pattern with separate read/write models",
+          "Event sourcing for audit trail and data history",
+          "Multi-region deployment on cloud platform (AWS/GCP/Azure)",
+          "Complete CI/CD pipeline with automated testing and deployment",
+          "Infrastructure as Code using Terraform or CloudFormation",
+          "Kubernetes deployment with auto-scaling and rolling updates",
+          "Comprehensive security: TLS, rate limiting, input validation, OWASP compliance",
+          "Secrets management with Vault or cloud-native solution",
+          "Performance optimization: caching, database indexing, query optimization",
+          "Full observability stack: logs, metrics, traces, and alerts",
+          "Load testing results demonstrating 10,000+ concurrent users",
+          "Disaster recovery plan and automated backups",
+          "Complete documentation including architecture diagrams, API docs, and runbooks"
+        ],
+        "skills_demonstrated": [
+          "Production-grade system design and architecture",
+          "Real-time communication protocols",
+          "Advanced backend patterns (CQRS, Event Sourcing)",
+          "Cloud infrastructure and DevOps practices",
+          "Security hardening and compliance",
+          "Performance engineering and optimization",
+          "SRE principles and incident management",
+          "Complete software delivery lifecycle"
+        ]
+      }
+    }
+  ],
+  "program_outcomes": {
+    "technical_skills": [
+      "Expert-level Go programming and idiomatic patterns",
+      "Production-ready RESTful and GraphQL API development",
+      "Microservices architecture and distributed systems design",
+      "Database design and optimization (SQL and NoSQL)",
+      "Cloud deployment and infrastructure management",
+      "DevOps and CI/CD pipeline implementation",
+      "Security best practices and compliance",
+      "Performance optimization and scalability patterns"
+    ],
+    "career_readiness": [
+      "4 substantial portfolio projects demonstrating progressive complexity",
+      "Experience with industry-standard tools and frameworks",
+      "Understanding of software engineering best practices and workflows",
+      "Ability to design, build, and deploy production systems independently",
+      "Knowledge of monitoring, debugging, and maintaining live systems"
+    ]
+  },
+  "recommended_weekly_structure": {
+    "weeks_1_12_per_quarter": {
+      "learning": "20-25 hours/week of structured learning and practice",
+      "projects": "5-10 hours/week on weekly mini-projects",
+      "breakdown": [
+        "Video lectures and reading: 8-10 hours",
+        "Coding exercises and labs: 10-12 hours",
+        "Weekly mini-project: 5-8 hours",
+        "Review and practice: 2-3 hours"
+      ]
+    },
+    "week_13_per_quarter": {
+      "capstone_project": "30-35 hours dedicated to capstone project completion",
+      "activities": [
+        "Project implementation",
+        "Testing and debugging",
+        "Documentation and presentation preparation",
+        "Code review and refinement"
+      ]
+    }
+  },
+  "assessment_strategy": {
+    "continuous_assessment": [
+      "Weekly coding challenges and mini-projects",
+      "Peer code reviews",
+      "Quiz assessments on theoretical concepts"
+    ],
+    "quarterly_capstones": [
+      "Evaluated on functionality, code quality, and best practices",
+      "Presentation and documentation review",
+      "Technical interview-style Q&A about implementation decisions"
+    ]
+  },
+  "prerequisites": {
+    "required": [
+      "Basic understanding of programming concepts (variables, loops, functions)",
+      "Familiarity with command line/terminal",
+      "Git basics for version control"
+    ],
+    "recommended": [
+      "Experience with any programming language",
+      "Basic understanding of web technologies (HTTP, JSON)",
+      "Exposure to databases (SQL basics)"
+    ]
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "quarter": "Q3",
+  "title": "Distributed Systems and Microservices Architecture",
+  "weeks": "27-39",
+  "total_weeks": 13,
+  "weekly_breakdown": [
+    {
+      "week": 27,
+      "primary_topic": "Week 27: Microservices Architecture Fundamentals",
+      "secondary_topic": "Service Boundaries and Domain-Driven Design",
+      "objective": "Understand microservices architecture principles, learn to identify proper service boundaries using domain-driven design, and design a basic multi-service system architecture."
+    },
+    {
+      "week": 28,
+      "primary_topic": "Week 28: Inter-Service Communication with REST",
+      "secondary_topic": "Service Discovery and Load Balancing Basics",
+      "objective": "Implement service-to-service communication using REST APIs, understand service discovery patterns, and build a basic load balancer for distributed services."
+    },
+    {
+      "week": 29,
+      "primary_topic": "Week 29: Introduction to Protocol Buffers and gRPC",
+      "secondary_topic": "Defining .proto Files and Code Generation",
+      "objective": "Learn Protocol Buffers for efficient serialization, define service contracts with .proto files, and implement basic gRPC services in Go."
+    },
+    {
+      "week": 30,
+      "primary_topic": "Week 30: Advanced gRPC Patterns",
+      "secondary_topic": "Streaming, Interceptors, and Error Handling",
+      "objective": "Master gRPC streaming (unary, server-side, client-side, bidirectional), implement interceptors for cross-cutting concerns, and handle errors effectively in distributed systems."
+    },
+    {
+      "week": 31,
+      "primary_topic": "Week 31: Message Queues with RabbitMQ",
+      "secondary_topic": "Exchanges, Queues, and Routing Patterns",
+      "objective": "Integrate RabbitMQ for asynchronous messaging, understand exchanges and routing patterns, and implement producer-consumer patterns for decoupled services."
+    },
+    {
+      "week": 32,
+      "primary_topic": "Week 32: Event-Driven Architecture with Kafka",
+      "secondary_topic": "Topics, Partitions, and Consumer Groups",
+      "objective": "Build event-driven systems using Apache Kafka, understand topics and partitions for scalability, and implement consumer groups for parallel processing."
+    },
+    {
+      "week": 33,
+      "primary_topic": "Week 33: Caching Strategies with Redis",
+      "secondary_topic": "Cache-Aside, Write-Through, and Session Management",
+      "objective": "Implement Redis for performance optimization, apply various caching strategies (cache-aside, write-through, read-through), and manage distributed sessions across microservices."
+    },
+    {
+      "week": 34,
+      "primary_topic": "Week 34: API Gateway Patterns",
+      "secondary_topic": "Request Routing, Rate Limiting, and Authentication",
+      "objective": "Design and implement an API gateway as a single entry point, handle request routing and aggregation, and implement cross-cutting concerns like rate limiting and authentication."
+    },
+    {
+      "week": 35,
+      "primary_topic": "Week 35: Resilience Patterns - Circuit Breakers",
+      "secondary_topic": "Timeouts, Retries, and Fallback Strategies",
+      "objective": "Implement circuit breaker patterns to prevent cascading failures, configure timeouts and retry policies, and design fallback strategies for service resilience."
+    },
+    {
+      "week": 36,
+      "primary_topic": "Week 36: Distributed Transactions and Saga Pattern",
+      "secondary_topic": "Choreography vs Orchestration",
+      "objective": "Understand distributed transaction challenges, implement the Saga pattern for managing long-running transactions, and compare choreography and orchestration approaches."
+    },
+    {
+      "week": 37,
+      "primary_topic": "Week 37: Distributed Tracing with OpenTelemetry and Jaeger",
+      "secondary_topic": "Spans, Traces, and Context Propagation",
+      "objective": "Instrument microservices with OpenTelemetry for distributed tracing, visualize request flows with Jaeger, and debug performance issues across service boundaries."
+    },
+    {
+      "week": 38,
+      "primary_topic": "Week 38: Observability - Monitoring with Prometheus and Grafana",
+      "secondary_topic": "Metrics, Alerts, and Dashboard Creation",
+      "objective": "Implement comprehensive monitoring with Prometheus metrics, create custom Grafana dashboards for system observability, and configure alerting for proactive issue detection."
+    },
+    {
+      "week": 39,
+      "primary_topic": "Week 39: Capstone Project - E-Commerce Microservices Platform",
+      "secondary_topic": "Integration, Testing, and Deployment",
+      "objective": "Build a complete distributed e-commerce system with 5+ microservices, integrate all learned technologies (gRPC, message queues, Redis, monitoring), deploy with Docker Compose/Kubernetes, and demonstrate production-ready architecture."
+    }
+  ],
+  "progression_notes": {
+    "weeks_27_30": "Foundation - Microservices architecture and inter-service communication",
+    "weeks_31_33": "Asynchronous patterns - Message queues and caching",
+    "weeks_34_36": "Advanced patterns - API gateway, resilience, and distributed transactions",
+    "weeks_37_38": "Observability - Tracing and monitoring",
+    "week_39": "Integration - Comprehensive capstone project bringing all concepts together"
+  }
+}

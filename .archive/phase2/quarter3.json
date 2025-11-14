@@ -1,0 +1,108 @@
+{
+  "program": {
+    "title": "52-Week Golang Backend Developer Program",
+    "duration": "52 weeks (4 quarters × 13 weeks)",
+    "description": "A comprehensive backend engineering curriculum designed to transform beginners into production-ready Go backend developers"
+  },
+  "quarter": "Q3",
+  "weeks": "27-39",
+  "theme": "Distributed Systems and Microservices Architecture",
+  "description": "Architect and build scalable microservices, implement message queues, caching strategies, and service communication patterns",
+  "learning_objectives": [
+    "Design and implement microservices architecture with proper service boundaries and communication patterns",
+    "Integrate message queues (RabbitMQ, Kafka) for asynchronous processing and event-driven architectures",
+    "Implement caching strategies using Redis for performance optimization and session management",
+    "Build and consume gRPC services with protocol buffers for efficient inter-service communication",
+    "Apply distributed system patterns including circuit breakers, service discovery, and distributed tracing"
+  ],
+  "key_topics": [
+    "Microservices architecture principles",
+    "Service-to-service communication (REST, gRPC)",
+    "Message queues (RabbitMQ, Kafka)",
+    "Event-driven architecture patterns",
+    "Caching strategies with Redis",
+    "API gateways and service mesh concepts",
+    "Protocol Buffers and gRPC",
+    "Circuit breakers and resilience patterns",
+    "Service discovery and load balancing",
+    "Distributed tracing (OpenTelemetry, Jaeger)",
+    "Observability and monitoring (Prometheus, Grafana)"
+  ],
+  "capstone_project": {
+    "title": "E-Commerce Microservices Platform",
+    "description": "Build a distributed e-commerce system with multiple microservices handling products, orders, inventory, payments, and notifications",
+    "requirements": [
+      "5+ microservices: API Gateway, User Service, Product Service, Order Service, Payment Service, Notification Service",
+      "gRPC for inter-service communication with protocol buffers",
+      "Event-driven architecture using RabbitMQ or Kafka for order processing",
+      "Redis caching for product catalog and session management",
+      "Saga pattern for distributed transactions (order → payment → inventory)",
+      "Circuit breaker implementation for external service calls",
+      "Centralized logging and distributed tracing with Jaeger",
+      "Docker Compose and Kubernetes manifests for deployment",
+      "Health checks and graceful shutdown for all services",
+      "Comprehensive monitoring with Prometheus and Grafana dashboards"
+    ],
+    "skills_demonstrated": [
+      "Microservices architecture and design",
+      "Event-driven patterns and message queues",
+      "gRPC and protocol buffers",
+      "Distributed system resilience patterns",
+      "Observability and monitoring",
+      "Container orchestration with Kubernetes"
+    ]
+  },
+  "recommended_weekly_structure": {
+    "weeks_1_12": {
+      "learning": "20-25 hours/week of structured learning and practice",
+      "projects": "5-10 hours/week on weekly mini-projects",
+      "breakdown": [
+        "Video lectures and reading: 8-10 hours",
+        "Coding exercises and labs: 10-12 hours",
+        "Weekly mini-project: 5-8 hours",
+        "Review and practice: 2-3 hours"
+      ]
+    },
+    "week_13": {
+      "capstone_project": "30-35 hours dedicated to capstone project completion",
+      "activities": [
+        "Project implementation",
+        "Testing and debugging",
+        "Documentation and presentation preparation",
+        "Code review and refinement"
+      ]
+    }
+  },
+  "assessment_strategy": {
+    "continuous_assessment": [
+      "Weekly coding challenges and mini-projects",
+      "Peer code reviews",
+      "Quiz assessments on theoretical concepts"
+    ],
+    "capstone_evaluation": [
+      "Evaluated on functionality, code quality, and best practices",
+      "Presentation and documentation review",
+      "Technical interview-style Q&A about implementation decisions"
+    ]
+  },
+  "context": {
+    "previous_quarter": "Q2: Web Services and API Development",
+    "builds_on": [
+      "RESTful API patterns from Q2 are replicated across multiple services",
+      "Database integration skills apply to each microservice's data layer",
+      "Authentication patterns extend to service mesh security",
+      "Middleware concepts scale to API gateway and service interceptors",
+      "Docker knowledge from Q2 enables multi-container orchestration"
+    ],
+    "prepares_for": {
+      "next_quarter": "Q4: Production Engineering and Advanced Backend Systems",
+      "key_connections": [
+        "Microservices architecture requires production deployment strategies",
+        "Distributed tracing and monitoring extend to full observability stacks",
+        "Service resilience patterns inform production reliability engineering",
+        "Kubernetes knowledge advances to production-grade deployments",
+        "Event-driven patterns enable advanced real-time system architectures"
+      ]
+    }
+  }
+}

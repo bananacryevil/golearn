@@ -1,0 +1,168 @@
+{
+  "quarter": "Q4",
+  "weeks": "40-52",
+  "theme": "Production Engineering and Advanced Backend Systems",
+  "weekly_topics": [
+    {
+      "week": 40,
+      "primary_topic": "Week 40: Cloud Fundamentals and AWS/GCP/Azure Introduction",
+      "secondary_topic": "Infrastructure as Code with Terraform Basics",
+      "objective": "Understand cloud computing fundamentals, set up cloud accounts, and learn basic infrastructure provisioning using Terraform to deploy simple Go applications to a cloud platform."
+    },
+    {
+      "week": 41,
+      "primary_topic": "Week 41: CI/CD Pipeline Design and Implementation",
+      "secondary_topic": "GitHub Actions and GitLab CI for Automated Testing",
+      "objective": "Design and implement continuous integration pipelines with automated testing, build processes, and artifact generation for Go applications using GitHub Actions or GitLab CI."
+    },
+    {
+      "week": 42,
+      "primary_topic": "Week 42: Advanced Kubernetes Patterns and Helm Charts",
+      "secondary_topic": "ConfigMaps, Secrets, and StatefulSets",
+      "objective": "Master advanced Kubernetes concepts including Helm chart creation, managing configuration and secrets, and deploying stateful applications with proper orchestration patterns."
+    },
+    {
+      "week": 43,
+      "primary_topic": "Week 43: Application Security and OWASP Best Practices",
+      "secondary_topic": "Input Validation, SQL Injection Prevention, and XSS Protection",
+      "objective": "Implement comprehensive security controls following OWASP guidelines, including input validation, protection against common vulnerabilities, and secure coding practices in Go applications."
+    },
+    {
+      "week": 44,
+      "primary_topic": "Week 44: Secrets Management and Encryption",
+      "secondary_topic": "HashiCorp Vault and AWS Secrets Manager Integration",
+      "objective": "Integrate secrets management solutions like Vault or cloud-native services, implement encryption at rest and in transit, and manage sensitive configuration data securely in production environments."
+    },
+    {
+      "week": 45,
+      "primary_topic": "Week 45: Performance Profiling and Optimization",
+      "secondary_topic": "pprof, Benchmarking, and Identifying Bottlenecks",
+      "objective": "Use Go's profiling tools (pprof) to analyze CPU, memory, and goroutine usage, write comprehensive benchmarks, and systematically identify and resolve performance bottlenecks."
+    },
+    {
+      "week": 46,
+      "primary_topic": "Week 46: Database Optimization and Query Tuning",
+      "secondary_topic": "Indexing Strategies, Query Plans, and Connection Pooling",
+      "objective": "Optimize database performance through proper indexing, query plan analysis, connection pool tuning, and implementing efficient data access patterns for high-throughput applications."
+    },
+    {
+      "week": 47,
+      "primary_topic": "Week 47: Real-Time Communication with WebSockets and SSE",
+      "secondary_topic": "gorilla/websocket and Event Streaming Patterns",
+      "objective": "Implement real-time bidirectional communication using WebSockets and Server-Sent Events, manage connection lifecycles, and build scalable real-time features in Go applications."
+    },
+    {
+      "week": 48,
+      "primary_topic": "Week 48: GraphQL API Development with Go",
+      "secondary_topic": "gqlgen and Schema-First Design",
+      "objective": "Design and implement GraphQL APIs using gqlgen, understand schema design, resolvers, dataloaders for N+1 prevention, and integrate GraphQL alongside existing REST endpoints."
+    },
+    {
+      "week": 49,
+      "primary_topic": "Week 49: CQRS and Event Sourcing Patterns",
+      "secondary_topic": "Separate Read/Write Models and Event Stores",
+      "objective": "Implement Command Query Responsibility Segregation (CQRS) pattern with separate read and write models, and apply event sourcing for audit trails and temporal data queries."
+    },
+    {
+      "week": 50,
+      "primary_topic": "Week 50: Advanced Deployment Strategies",
+      "secondary_topic": "Blue-Green Deployments, Canary Releases, and Feature Flags",
+      "objective": "Implement zero-downtime deployment strategies including blue-green deployments and canary releases, use feature flags for gradual rollouts, and manage deployment risks in production."
+    },
+    {
+      "week": 51,
+      "primary_topic": "Week 51: SRE Principles and Incident Management",
+      "secondary_topic": "SLIs, SLOs, SLAs, and On-Call Best Practices",
+      "objective": "Apply Site Reliability Engineering principles by defining Service Level Indicators/Objectives/Agreements, implement comprehensive alerting strategies, and develop incident response runbooks and disaster recovery plans."
+    },
+    {
+      "week": 52,
+      "primary_topic": "Week 52: Capstone Project - Real-Time Collaborative Platform",
+      "secondary_topic": "Integration and Production Deployment",
+      "objective": "Complete the production-ready real-time collaborative platform capstone project, integrating all Q4 concepts including cloud deployment, CI/CD, security, performance optimization, real-time features, and comprehensive observability."
+    }
+  ],
+  "mini_projects": [
+    {
+      "week": 40,
+      "project": "Deploy a simple Go API to AWS/GCP/Azure using Terraform",
+      "focus": "Cloud provisioning and IaC basics"
+    },
+    {
+      "week": 41,
+      "project": "Build a CI/CD pipeline with automated tests and deployments",
+      "focus": "Automation and continuous delivery"
+    },
+    {
+      "week": 42,
+      "project": "Create a Helm chart for a multi-service application",
+      "focus": "Kubernetes package management"
+    },
+    {
+      "week": 43,
+      "project": "Secure an existing API with OWASP best practices",
+      "focus": "Security hardening"
+    },
+    {
+      "week": 44,
+      "project": "Integrate Vault for secrets management in a microservice",
+      "focus": "Secrets lifecycle management"
+    },
+    {
+      "week": 45,
+      "project": "Profile and optimize a slow API endpoint",
+      "focus": "Performance analysis"
+    },
+    {
+      "week": 46,
+      "project": "Optimize database queries and add strategic indexes",
+      "focus": "Database performance"
+    },
+    {
+      "week": 47,
+      "project": "Build a real-time chat room with WebSockets",
+      "focus": "Real-time communication"
+    },
+    {
+      "week": 48,
+      "project": "Convert a REST API to GraphQL with gqlgen",
+      "focus": "GraphQL implementation"
+    },
+    {
+      "week": 49,
+      "project": "Implement CQRS for a domain with event sourcing",
+      "focus": "Advanced architectural patterns"
+    },
+    {
+      "week": 50,
+      "project": "Set up blue-green deployment with health checks",
+      "focus": "Zero-downtime deployments"
+    },
+    {
+      "week": 51,
+      "project": "Define SLOs and create alerting rules with runbooks",
+      "focus": "SRE practices"
+    },
+    {
+      "week": 52,
+      "project": "Complete and deploy capstone project",
+      "focus": "End-to-end production system"
+    }
+  ],
+  "progression_notes": {
+    "builds_on_q3": [
+      "Microservices from Q3 are now deployed to production cloud environments",
+      "Kubernetes knowledge advances from basic deployments to production operations",
+      "Observability tools expand to comprehensive SRE practices with SLIs/SLOs",
+      "Message queue patterns enable event sourcing implementations",
+      "Distributed tracing informs performance optimization strategies"
+    ],
+    "career_readiness": [
+      "By week 52, students will have built 4 substantial portfolio projects",
+      "Complete understanding of production deployment and operations",
+      "Industry-standard DevOps and SRE practices",
+      "Security-first mindset with hands-on implementation experience",
+      "Ability to design, deploy, and maintain production systems independently"
+    ]
+  }
+}

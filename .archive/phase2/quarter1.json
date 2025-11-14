@@ -1,0 +1,109 @@
+{
+  "program": {
+    "title": "52-Week Golang Backend Developer Program",
+    "duration": "52 weeks (4 quarters × 13 weeks)",
+    "description": "A comprehensive backend engineering curriculum designed to transform beginners into production-ready Go backend developers"
+  },
+  "quarter": "Q1",
+  "weeks": "1-13",
+  "theme": "Go Foundations and Programming Fundamentals",
+  "description": "Master Go syntax, core programming concepts, and build a strong foundation in software engineering principles",
+  "prerequisites": {
+    "required": [
+      "Basic understanding of programming concepts (variables, loops, functions)",
+      "Familiarity with command line/terminal",
+      "Git basics for version control"
+    ],
+    "recommended": [
+      "Experience with any programming language",
+      "Basic understanding of web technologies (HTTP, JSON)",
+      "Exposure to databases (SQL basics)"
+    ]
+  },
+  "learning_objectives": [
+    "Write idiomatic Go code using variables, control structures, functions, and error handling patterns",
+    "Understand Go's type system, including structs, interfaces, and composition over inheritance",
+    "Master Go's concurrency primitives (goroutines, channels, select) and concurrent programming patterns",
+    "Apply testing methodologies using Go's built-in testing framework and table-driven tests",
+    "Understand memory management, pointers, and Go's garbage collection behavior"
+  ],
+  "key_topics": [
+    "Go syntax and basic constructs",
+    "Functions, methods, and interfaces",
+    "Error handling and panic/recover",
+    "Goroutines and channels",
+    "Packages and modules",
+    "Testing and benchmarking",
+    "Working with JSON and file I/O",
+    "Standard library exploration"
+  ],
+  "capstone_project": {
+    "title": "Concurrent File Processing System",
+    "description": "Build a CLI application that processes large datasets concurrently, demonstrating mastery of goroutines, channels, and error handling",
+    "requirements": [
+      "Parse and validate command-line arguments",
+      "Read multiple large files concurrently using worker pools",
+      "Process data (e.g., log analysis, CSV transformation, or text statistics)",
+      "Aggregate results using channels and synchronization primitives",
+      "Generate formatted reports with comprehensive error handling",
+      "Include unit tests with >80% code coverage",
+      "Implement graceful shutdown and context cancellation"
+    ],
+    "skills_demonstrated": [
+      "Concurrent programming patterns",
+      "Error handling and validation",
+      "File I/O and data processing",
+      "Testing and documentation",
+      "CLI design and user experience"
+    ]
+  },
+  "recommended_weekly_structure": {
+    "weeks_1_12": {
+      "learning": "20-25 hours/week of structured learning and practice",
+      "projects": "5-10 hours/week on weekly mini-projects",
+      "breakdown": [
+        "Video lectures and reading: 8-10 hours",
+        "Coding exercises and labs: 10-12 hours",
+        "Weekly mini-project: 5-8 hours",
+        "Review and practice: 2-3 hours"
+      ]
+    },
+    "week_13": {
+      "capstone_project": "30-35 hours dedicated to capstone project completion",
+      "activities": [
+        "Project implementation",
+        "Testing and debugging",
+        "Documentation and presentation preparation",
+        "Code review and refinement"
+      ]
+    }
+  },
+  "assessment_strategy": {
+    "continuous_assessment": [
+      "Weekly coding challenges and mini-projects",
+      "Peer code reviews",
+      "Quiz assessments on theoretical concepts"
+    ],
+    "capstone_evaluation": [
+      "Evaluated on functionality, code quality, and best practices",
+      "Presentation and documentation review",
+      "Technical interview-style Q&A about implementation decisions"
+    ]
+  },
+  "context": {
+    "previous_quarter": null,
+    "builds_on": [
+      "This is the foundation quarter - no prerequisites from previous quarters"
+    ],
+    "prepares_for": {
+      "next_quarter": "Q2: Web Services and API Development",
+      "key_connections": [
+        "Go fundamentals learned here are essential for building web services",
+        "Error handling patterns will be used extensively in HTTP handlers",
+        "Goroutines and channels knowledge enables concurrent request handling",
+        "Testing methodologies will extend to API integration testing",
+        "Package organization principles apply to structuring web applications"
+      ]
+    }
+  }
+}

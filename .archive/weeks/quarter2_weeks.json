@@ -1,0 +1,110 @@
+{
+  "quarter": "Q2",
+  "title": "Web Services and API Development",
+  "weeks": "14-26",
+  "total_weeks": 13,
+  "weekly_topics": [
+    {
+      "week": 14,
+      "primary_topic": "Week 14: HTTP Fundamentals and net/http Package",
+      "secondary_topic": "Understanding HTTP Methods, Status Codes, and Headers",
+      "objective": "Master the fundamentals of HTTP protocol and build basic HTTP servers using Go's standard net/http package, understanding request/response lifecycle, routing, and handler functions."
+    },
+    {
+      "week": 15,
+      "primary_topic": "Week 15: RESTful API Design Principles",
+      "secondary_topic": "Resource Naming, Endpoint Design, and HTTP Method Semantics",
+      "objective": "Learn REST architectural constraints and design clean, consistent RESTful APIs with proper resource modeling, URI conventions, and idempotent operations."
+    },
+    {
+      "week": 16,
+      "primary_topic": "Week 16: Web Frameworks - gorilla/mux and chi",
+      "secondary_topic": "Advanced Routing, Path Parameters, and Query Strings",
+      "objective": "Implement sophisticated routing patterns using popular Go web frameworks, handle path variables, query parameters, and build more maintainable API structures."
+    },
+    {
+      "week": 17,
+      "primary_topic": "Week 17: Database Integration with PostgreSQL",
+      "secondary_topic": "database/sql Package, Connection Pooling, and Prepared Statements",
+      "objective": "Connect Go applications to PostgreSQL databases, manage connection pools efficiently, execute queries safely using prepared statements, and handle database errors properly."
+    },
+    {
+      "week": 18,
+      "primary_topic": "Week 18: SQL Fundamentals and Database Design",
+      "secondary_topic": "Schema Design, Relationships, Indexes, and Migrations",
+      "objective": "Design normalized database schemas, create efficient indexes, understand ACID properties, and implement database migrations for version-controlled schema evolution."
+    },
+    {
+      "week": 19,
+      "primary_topic": "Week 19: ORM Patterns with GORM vs Raw SQL",
+      "secondary_topic": "Model Definitions, Associations, and Query Building",
+      "objective": "Compare ORM and raw SQL approaches, implement CRUD operations using GORM, manage associations and relationships, and understand trade-offs between abstraction and control."
+    },
+    {
+      "week": 20,
+      "primary_topic": "Week 20: Middleware Architecture and Request Processing",
+      "secondary_topic": "Logging, CORS, Request ID Tracking, and Middleware Chaining",
+      "objective": "Build reusable middleware for cross-cutting concerns like logging, CORS handling, request tracing, and recovery, understanding the middleware chain execution flow."
+    },
+    {
+      "week": 21,
+      "primary_topic": "Week 21: Authentication with JWT",
+      "secondary_topic": "Token Generation, Validation, and Refresh Token Strategies",
+      "objective": "Implement secure JWT-based authentication, generate and validate tokens, handle token expiration and refresh, and protect API endpoints with authentication middleware."
+    },
+    {
+      "week": 22,
+      "primary_topic": "Week 22: Authorization and Role-Based Access Control (RBAC)",
+      "secondary_topic": "Permission Models, Role Management, and Access Control Middleware",
+      "objective": "Design and implement RBAC systems with roles and permissions, create authorization middleware, and enforce fine-grained access control across API resources."
+    },
+    {
+      "week": 23,
+      "primary_topic": "Week 23: Input Validation and Error Handling",
+      "secondary_topic": "Validation Libraries, Custom Validators, and Structured Error Responses",
+      "objective": "Implement comprehensive input validation using validator libraries, create custom validation rules, and design consistent error response formats with proper HTTP status codes."
+    },
+    {
+      "week": 24,
+      "primary_topic": "Week 24: API Documentation with OpenAPI/Swagger",
+      "secondary_topic": "Swagger Annotations, API Specifications, and Interactive Documentation",
+      "objective": "Document APIs using OpenAPI specification, generate interactive Swagger UI documentation, maintain API contracts, and enable API-first development workflows."
+    },
+    {
+      "week": 25,
+      "primary_topic": "Week 25: API Testing Strategies and Integration Tests",
+      "secondary_topic": "Table-Driven Tests, Mock Databases, and HTTP Testing Utilities",
+      "objective": "Write comprehensive unit and integration tests for API endpoints, use httptest package for HTTP handler testing, implement test fixtures, and achieve high test coverage."
+    },
+    {
+      "week": 26,
+      "primary_topic": "Week 26: Capstone Project - Task Management API",
+      "secondary_topic": "Multi-tenancy, Pagination, Docker Compose, and Production Deployment",
+      "objective": "Build a complete production-ready RESTful API with authentication, RBAC, multi-tenant data isolation, comprehensive testing, Swagger documentation, and containerized deployment setup."
+    }
+  ],
+  "progression_notes": {
+    "weeks_14_16": "Foundation phase focusing on HTTP fundamentals and routing patterns",
+    "weeks_17_19": "Database integration phase covering SQL, ORMs, and data persistence",
+    "weeks_20_22": "Security phase implementing middleware, authentication, and authorization",
+    "weeks_23_25": "Quality and documentation phase with validation, error handling, testing, and API documentation",
+    "week_26": "Integration phase bringing all concepts together in a comprehensive capstone project"
+  },
+  "key_deliverables": {
+    "weekly_mini_projects": [
+      "Week 14: Build a simple HTTP server with multiple endpoints",
+      "Week 15: Design and implement a RESTful bookstore API",
+      "Week 16: Refactor previous project using gorilla/mux or chi",
+      "Week 17: Create a database-backed contact management API",
+      "Week 18: Design and implement a blog database schema with migrations",
+      "Week 19: Build a GORM-based inventory management system",
+      "Week 20: Add logging, CORS, and recovery middleware to existing API",
+      "Week 21: Implement user registration and JWT login system",
+      "Week 22: Add role-based permissions to user management API",
+      "Week 23: Create a validation layer for e-commerce product API",
+      "Week 24: Generate Swagger documentation for existing API project",
+      "Week 25: Write integration test suite for previous projects"
+    ],
+    "capstone_project": "Task Management API with Multi-tenancy - Complete production-ready system"
+  }
+}
