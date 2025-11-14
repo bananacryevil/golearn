@@ -16,57 +16,36 @@
     },
     {
       "parameters": {
-        "operation": "executeQuery",
-        "query": "SELECT * FROM cycles WHERE status='active' ORDER BY id DESC LIMIT 1",
-        "options": {}
+        "jsCode": "const Database = require('better-sqlite3');\nconst db = new Database('e:/repos/golearn/data/curriculum.db');\n\nconst row = db.prepare('SELECT * FROM cycles WHERE status=? ORDER BY id DESC LIMIT 1').get('active');\ndb.close();\n\nreturn {\n  json: row || {}\n};",
+        "mode": "runOnceForAllItems"
       },
       "id": "get-active-cycle",
       "name": "Get Active Cycle",
-      "type": "n8n-nodes-base.sqlite",
+      "type": "n8n-nodes-base.code",
       "position": [450, 300],
-      "typeVersion": 1,
-      "credentials": {
-        "sqlite": {
-          "id": "1",
-          "name": "SQLite - Curriculum DB"
-        }
-      }
+      "typeVersion": 2
     },
     {
       "parameters": {
-        "operation": "executeQuery",
-        "query": "SELECT * FROM assessments ORDER BY id DESC LIMIT 5",
-        "options": {}
+        "jsCode": "const Database = require('better-sqlite3');\nconst db = new Database('e:/repos/golearn/data/curriculum.db');\n\nconst rows = db.prepare('SELECT * FROM assessments ORDER BY id DESC LIMIT 5').all();\ndb.close();\n\nreturn {\n  json: rows\n};",
+        "mode": "runOnceForAllItems"
       },
       "id": "get-recent-assessments",
       "name": "Get Recent Assessments",
-      "type": "n8n-nodes-base.sqlite",
+      "type": "n8n-nodes-base.code",
       "position": [650, 300],
-      "typeVersion": 1,
-      "credentials": {
-        "sqlite": {
-          "id": "1",
-          "name": "SQLite - Curriculum DB"
-        }
-      }
+      "typeVersion": 2
     },
     {
       "parameters": {
-        "operation": "executeQuery",
-        "query": "SELECT concept_name, current_score, times_seen FROM concept_mastery ORDER BY concept_name",
-        "options": {}
+        "jsCode": "const Database = require('better-sqlite3');\nconst db = new Database('e:/repos/golearn/data/curriculum.db');\n\nconst rows = db.prepare('SELECT concept_name, current_score, times_seen FROM concept_mastery ORDER BY concept_name').all();\ndb.close();\n\nreturn {\n  json: rows\n};",
+        "mode": "runOnceForAllItems"
       },
       "id": "get-concept-mastery",
       "name": "Get Concept Mastery",
-      "type": "n8n-nodes-base.sqlite",
+      "type": "n8n-nodes-base.code",
       "position": [650, 450],
-      "typeVersion": 1,
-      "credentials": {
-        "sqlite": {
-          "id": "1",
-          "name": "SQLite - Curriculum DB"
-        }
-      }
+      "typeVersion": 2
     },
     {
       "parameters": {

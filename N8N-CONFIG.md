@@ -79,8 +79,7 @@ The GoLearn system uses 3 N8N workflows that must be imported and configured.
    - Path: `submit`
    - Enable "Respond to Webhook" at end
 
-2. **SQLite Credentials**: All SQLite nodes need:
-   - Credential: "SQLite - Curriculum DB"
+2. **Database Access**: Code nodes use `better-sqlite3` for direct database access:
    - Database path: `e:/repos/golearn/data/curriculum.db`
 
 3. **OpenAI - Assess Essay and Code**:
@@ -124,7 +123,7 @@ curl -X POST http://localhost:5678/webhook/submit `
 **Common Issues**:
 
 ❌ **Timeout**: Increase to 180s in Settings
-❌ **SQLite errors**: Verify credential path matches actual DB location
+❌ **Database errors**: Verify database file exists at `e:/repos/golearn/data/curriculum.db`
 ❌ **OpenAI errors**: Check API key, model availability, credits
 ❌ **GitHub 404**: Ensure repo is public and branch is `main`
 
@@ -187,7 +186,7 @@ For each workflow:
 1. ✅ Import JSON file into N8N
 2. ✅ Update all file paths for your system
 3. ✅ Configure OpenAI credentials
-4. ✅ Configure SQLite credentials  
+4. ✅ Verify database file exists  
 5. ✅ Verify webhook paths
 6. ✅ Set execution timeout (180s for main workflow)
 7. ✅ Toggle "Active" switch (top right, should be green)
@@ -325,7 +324,7 @@ Edit "Generate Next Curriculum" prompt:
 All workflows require:
 - ✅ Correct file paths for your system
 - ✅ OpenAI API credentials configured
-- ✅ SQLite database credentials configured
+- ✅ SQLite database file exists and is initialized
 - ✅ Active state (green toggle)
 
 Happy automating! 🤖

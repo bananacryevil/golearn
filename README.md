@@ -41,6 +41,15 @@ golearn/
 └── prototype.txt          # Original concept document
 ```
 
+## ⚠️ Important: Bug Fixes Applied
+
+**FIXED (Nov 13, 2025)**: See [FIXES.md](FIXES.md) for details on recent bug fixes:
+- ✅ Replaced SQLite nodes with Code nodes (N8N doesn't have SQLite connection type)
+- ✅ Fixed Merge node configuration for proper Q1-Q4 merging
+- ✅ Fixed binary data extraction in Combine JSON node
+
+**If you imported workflows before this date**, please re-import them using the updated JSON files.
+
 ## Setup Instructions
 
 ### Prerequisites
@@ -258,6 +267,7 @@ DATABASE_PATH=./data/curriculum.db
 
 ## Quick Links
 
+- 🔧 **[FIXES.md](FIXES.md)** - Recent bug fixes and re-import instructions (READ THIS FIRST!)
 - 🚀 **[QUICKREF.md](QUICKREF.md)** - Quick reference card (start here for daily use!)
 - 📋 **[SETUP.md](SETUP.md)** - Complete setup instructions (first-time setup)
 - 📊 **[IMPLEMENTATION.md](IMPLEMENTATION.md)** - Full implementation details and architecture

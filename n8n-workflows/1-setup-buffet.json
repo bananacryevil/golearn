@@ -55,10 +55,7 @@
     },
     {
       "parameters": {
-        "mode": "combine",
-        "mergeByFields": {
-          "values": []
-        },
+        "mode": "mergeByIndex",
         "options": {}
       },
       "id": "merge-files",
@@ -69,7 +66,8 @@
     },
     {
       "parameters": {
-        "jsCode": "// Combine all JSON files into one string\nconst files = [\n  $input.first().json,\n  $input.all()[1].json,\n  $input.all()[2].json,\n  $input.all()[3].json\n];\n\nconst combined = files.map(f => JSON.stringify(f, null, 2)).join('\\n\\n');\n\nreturn {\n  json: {\n    allWeeks: combined\n  }\n};"
+        "jsCode": "// Combine all JSON files into one string\nconst items = $input.all();\nconst files = items.map(item => {\n  if (item.binary && item.binary.data) {\n    const buffer = Buffer.from(item.binary.data.data);\n    return JSON.parse(buffer.toString('utf8'));\n  }\n  return item.json;\n});\n\nconst combined = JSON.stringify(files, null, 2);\n\nreturn {\n  json: {\n    allWeeks: combined\n  }\n};",
+        "mode": "runOnceForAllItems"
       },
       "id": "combine-json",
       "name": "Combine JSON",

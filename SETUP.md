@@ -45,14 +45,7 @@ N8N will start at `http://localhost:5678`
 3. Enter your OpenAI API key
 4. Save as "OpenAI API"
 
-### Step 5: Configure SQLite Credentials
-
-1. In N8N, go to "Settings" → "Credentials"
-2. Click "Add Credential" → "SQLite"
-3. Database file path: `e:/repos/golearn/data/curriculum.db`
-4. Save as "SQLite - Curriculum DB"
-
-### Step 6: Generate Topic Buffet (One-Time Setup)
+### Step 5: Generate Topic Buffet (One-Time Setup)
 
 1. Open "Setup: Generate Topic Buffet" workflow
 2. Click "Execute Workflow"
@@ -60,14 +53,14 @@ N8N will start at `http://localhost:5678`
 4. Verify `data/topic_buffet.json` was created
 5. Optionally review and edit concept names for clarity
 
-### Step 7: Activate Main Workflows
+### Step 6: Activate Main Workflows
 
 1. Open "Main: Submit Assignment" workflow
 2. Click "Active" toggle in top right (should turn green)
 3. Open "Query: Current Status" workflow
 4. Click "Active" toggle
 
-### Step 8: Install Frontend
+### Step 7: Install Frontend
 
 ```powershell
 cd frontend
@@ -94,7 +87,6 @@ Visit `http://localhost:3000`
 ✅ N8N is running at `http://localhost:5678`  
 ✅ All 3 workflows imported successfully  
 ✅ OpenAI credentials configured  
-✅ SQLite credentials configured  
 ✅ Topic buffet generated (`data/topic_buffet.json` exists)  
 ✅ Main workflows are "Active" (green toggle)  
 ✅ Frontend running at `http://localhost:3000`  

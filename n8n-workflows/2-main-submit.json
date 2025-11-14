@@ -16,21 +16,14 @@
     },
     {
       "parameters": {
-        "operation": "executeQuery",
-        "query": "SELECT MAX(cycle_num) as max_cycle FROM cycles",
-        "options": {}
+        "jsCode": "const Database = require('better-sqlite3');\nconst db = new Database('e:/repos/golearn/data/curriculum.db');\n\nconst row = db.prepare('SELECT MAX(cycle_num) as max_cycle FROM cycles').get();\ndb.close();\n\nreturn {\n  json: {\n    max_cycle: row.max_cycle\n  }\n};",
+        "mode": "runOnceForAllItems"
       },
       "id": "check-cycle",
       "name": "Check Current Cycle",
-      "type": "n8n-nodes-base.sqlite",
+      "type": "n8n-nodes-base.code",
       "position": [450, 300],
-      "typeVersion": 1,
-      "credentials": {
-        "sqlite": {
-          "id": "1",
-          "name": "SQLite - Curriculum DB"
-        }
-      }
+      "typeVersion": 2
     },
     {
       "parameters": {
@@ -52,21 +45,14 @@
     },
     {
       "parameters": {
-        "operation": "executeQuery",
-        "query": "=INSERT INTO cycles (cycle_num, curriculum_json, status)\nVALUES (1, '{{ $node[\"Read Bootstrap\"].json.curriculum }}', 'active')",
-        "options": {}
+        "jsCode": "const Database = require('better-sqlite3');\nconst db = new Database('e:/repos/golearn/data/curriculum.db');\n\nconst bootstrapData = $node['Read Bootstrap'].json;\nconst curriculumJson = JSON.stringify(bootstrapData);\n\ndb.prepare('INSERT INTO cycles (cycle_num, curriculum_json, status) VALUES (?, ?, ?)').run(1, curriculumJson, 'active');\ndb.close();\n\nreturn {\n  json: {\n    success: true,\n    curriculum: bootstrapData\n  }\n};",
+        "mode": "runOnceForAllItems"
       },
       "id": "insert-bootstrap",
       "name": "Insert Bootstrap Cycle",
-      "type": "n8n-nodes-base.sqlite",
+      "type": "n8n-nodes-base.code",
       "position": [850, 200],
-      "typeVersion": 1,
-      "credentials": {
-        "sqlite": {
-          "id": "1",
-          "name": "SQLite - Curriculum DB"
-        }
-      }
+      "typeVersion": 2
     },
     {
       "parameters": {
@@ -81,21 +67,14 @@
     },
     {
       "parameters": {
-        "operation": "executeQuery",
-        "query": "SELECT curriculum_json FROM cycles WHERE status='active' ORDER BY id DESC LIMIT 1",
-        "options": {}
+        "jsCode": "const Database = require('better-sqlite3');\nconst db = new Database('e:/repos/golearn/data/curriculum.db');\n\nconst row = db.prepare('SELECT curriculum_json FROM cycles WHERE status=? ORDER BY id DESC LIMIT 1').get('active');\ndb.close();\n\nreturn {\n  json: {\n    curriculum_json: row ? row.curriculum_json : null\n  }\n};",
+        "mode": "runOnceForAllItems"
       },
       "id": "get-current-curriculum",
       "name": "Get Current Curriculum",
-      "type": "n8n-nodes-base.sqlite",
+      "type": "n8n-nodes-base.code",
       "position": [850, 400],
-      "typeVersion": 1,
-      "credentials": {
-        "sqlite": {
-          "id": "1",
-          "name": "SQLite - Curriculum DB"
-        }
-      }
+      "typeVersion": 2
     },
     {
       "parameters": {
@@ -214,21 +193,14 @@
     },
     {
       "parameters": {
-        "operation": "executeQuery",
-        "query": "=UPDATE cycles SET status='completed' WHERE status='active';\n\nINSERT INTO cycles (cycle_num, curriculum_json, status)\nVALUES (\n  (SELECT COALESCE(MAX(cycle_num), 0) + 1 FROM cycles),\n  '{{ JSON.stringify($json.curriculum) }}',\n  'active'\n);\n\nSELECT last_insert_rowid() as new_cycle_id, \n       (SELECT cycle_num FROM cycles WHERE id = last_insert_rowid()) as new_cycle_num;",
-        "options": {}
+        "jsCode": "const Database = require('better-sqlite3');\nconst db = new Database('e:/repos/golearn/data/curriculum.db');\n\n// Update existing active cycles to completed\ndb.prepare('UPDATE cycles SET status=? WHERE status=?').run('completed', 'active');\n\n// Get next cycle number\nconst maxCycle = db.prepare('SELECT COALESCE(MAX(cycle_num), 0) as max_num FROM cycles').get();\nconst newCycleNum = maxCycle.max_num + 1;\n\n// Insert new cycle\nconst curriculumJson = JSON.stringify($json.curriculum);\nconst result = db.prepare('INSERT INTO cycles (cycle_num, curriculum_json, status) VALUES (?, ?, ?)').run(newCycleNum, curriculumJson, 'active');\n\nconst newCycleId = result.lastInsertRowid;\ndb.close();\n\nreturn {\n  json: {\n    new_cycle_id: newCycleId,\n    new_cycle_num: newCycleNum\n  }\n};",
+        "mode": "runOnceForAllItems"
       },
       "id": "insert-new-cycle",
       "name": "Insert New Cycle",
-      "type": "n8n-nodes-base.sqlite",
+      "type": "n8n-nodes-base.code",
       "position": [2650, 400],
-      "typeVersion": 1,
-      "credentials": {
-        "sqlite": {
-          "id": "1",
-          "name": "SQLite - Curriculum DB"
-        }
-      }
+      "typeVersion": 2
     },
     {
       "parameters": {
